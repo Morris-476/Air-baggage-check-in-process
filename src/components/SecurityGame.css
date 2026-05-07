@@ -1,0 +1,197 @@
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.game-header {
+  margin-bottom: 20px;
+}
+
+.game-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: #0077CC;
+  margin-bottom: 6px;
+}
+
+.game-title {
+  font-family: var(--font-title);
+  font-size: 30px;
+  letter-spacing: 0.05em;
+  color: #7A5200;
+  margin-bottom: 10px;
+}
+
+.game-desc {
+  font-size: 15px;
+  color: #4A4230;
+  line-height: 1.75;
+}
+
+.game-desc strong {
+  color: #1A1612;
+}
+
+.game-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 20px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.game-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 13px;
+  border-radius: 4px;
+  border: 1px solid rgba(120, 100, 60, 0.2);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  font-size: 14px;
+  color: #3A3226;
+  user-select: none;
+}
+
+.game-item:hover {
+  background: rgba(120, 100, 60, 0.06);
+  border-color: rgba(120, 100, 60, 0.3);
+}
+
+.game-item.checked {
+  border-color: rgba(122, 82, 0, 0.4);
+  background: rgba(122, 82, 0, 0.07);
+  color: #1A1612;
+}
+
+.game-item.bad {
+  border-color: rgba(231, 76, 60, 0.5);
+  background: var(--danger-bg);
+  color: #F08070;
+}
+
+.game-item.good {
+  border-color: rgba(46, 204, 113, 0.4);
+  background: rgba(46, 204, 113, 0.08);
+  color: #1A3A20;
+}
+
+.game-checkbox {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  flex-shrink: 0;
+  color: var(--amber);
+  width: 16px;
+}
+
+.game-item-name {
+  flex: 1;
+}
+
+.game-badge-bad {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--danger);
+  flex-shrink: 0;
+}
+
+.game-badge-ok {
+  font-size: 13px;
+  color: var(--success);
+  flex-shrink: 0;
+}
+
+.game-submit-btn {
+  width: 100%;
+  padding: 13px;
+  background: var(--amber);
+  color: #0D1B2A;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.game-submit-btn:hover {
+  background: var(--amber-light);
+  transform: translateY(-1px);
+}
+
+.game-result {
+  margin-top: 16px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.game-result-pass {
+  padding: 18px;
+  background: var(--success-bg);
+  border: 1px solid rgba(46, 204, 113, 0.25);
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.game-result-fail {
+  padding: 18px;
+  background: var(--danger-bg);
+  border: 1px solid rgba(231, 76, 60, 0.25);
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.result-title {
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: #1A1612;
+}
+
+.result-body {
+  font-size: 14px;
+  color: #3A3226;
+  margin-bottom: 14px;
+}
+
+.violation-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.violation-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.violation-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #F08070;
+}
+
+.violation-reason {
+  font-size: 13px;
+  color: #5A4A35;
+  line-height: 1.65;
+}
+
+.game-continue-hint {
+  font-size: 13px;
+  color: #0077CC;
+  font-family: var(--font-mono);
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+  text-align: center;
+}

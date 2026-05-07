@@ -1,0 +1,29 @@
+.route-map {
+  width: 100%;
+}
+
+.route-intro {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 40px;
+  padding: 20px 24px;
+  border-left: 3px solid var(--amber);
+  background: rgba(245, 166, 35, 0.04);
+  border-radius: 0 4px 4px 0;
+}
+
+.route-svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.node-pulse {
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.55; r: 44; }
+  50%       { opacity: 0.1;  r: 56; }
+}

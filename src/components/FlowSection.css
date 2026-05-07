@@ -1,0 +1,21 @@
+.flow-section {
+  display: flex;
+  align-items: flex-start;
+  background-color: var(--bg-primary);
+}
+
+.flow-map-col {
+  flex: 2;
+  min-width: 0;
+  padding: 60px 32px 80px 48px;
+}
+
+.flow-panel-col {
+  flex: 0 0 460px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  border-left: 1px solid rgba(160, 130, 60, 0.3);
+  background: #FAF8F0;
+  overflow: hidden;
+}
